@@ -1,0 +1,20 @@
+version: "3.10"
+
+services:
+  backend:
+    build: ./backend
+    container_name: analytics-backend
+    ports:
+      - "5000:5000"
+    env_file:
+      - ./backend/.env
+
+  frontend:
+    build: ./frontend
+    container_name: analytics-frontend
+    ports:
+      - "3000:3000"
+    env_file:
+      - ./frontend/.env
+    depends_on:
+      - backend

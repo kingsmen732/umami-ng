@@ -6,6 +6,7 @@ click==8.2.1
 deprecation==2.1.0
 flask==3.1.2
 flask-cors==6.0.1
+flask-limiter==3.8.0
 h11==0.16.0
 h2==4.3.0
 hpack==4.1.0
@@ -15,8 +16,9 @@ hyperframe==6.1.0
 idna==3.10
 itsdangerous==2.2.0
 jinja2==3.1.6
+limits==4.0.1
 markupsafe==3.0.2
-packaging==25.0
+packaging<25.0
 postgrest==1.1.1
 pycountry==24.6.1
 pydantic==2.11.7
@@ -39,3 +41,4 @@ ua-parser-builtins==0.18.0.post1
 user-agents==2.2.0
 websockets==15.0.1
 werkzeug==3.1.3
+
